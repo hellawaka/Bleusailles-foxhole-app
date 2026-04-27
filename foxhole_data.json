@@ -1,0 +1,203 @@
+{
+  "items": [
+    {"name_en": "Salvage", "name_fr": "Matériaux de Récupération", "category": "Raw", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/4/4b/SalvageIcon.png"},
+    {"name_en": "Coal", "name_fr": "Charbon", "category": "Raw", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/c/c2/CoalIcon.png"},
+    {"name_en": "Components", "name_fr": "Composants", "category": "Raw", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/c/c2/ComponentIcon.png"},
+    {"name_en": "Sulfur", "name_fr": "Soufre", "category": "Raw", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/0/07/SulfurIcon.png"},
+    {"name_en": "Water", "name_fr": "Eau", "category": "Raw", "stack": 0, "icon_url": "https://foxhole.wiki.gg/images/9/91/WaterIcon.png"},
+    {"name_en": "Gravel", "name_fr": "Gravier", "category": "Raw", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/9/9d/GravelIcon.png"},
+    {"name_en": "Oil", "name_fr": "Pétrole Brut", "category": "Raw", "stack": 0, "icon_url": "https://foxhole.wiki.gg/images/5/52/OilIcon.png"},
+    
+    {"name_en": "Basic Materials", "name_fr": "Matériaux de Base (B-Mats)", "category": "Refined", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/1/12/BasicMaterialsIcon.png"},
+    {"name_en": "Refined Materials", "name_fr": "Matériaux Raffinés (R-Mats)", "category": "Refined", "stack": 20, "icon_url": "https://foxhole.wiki.gg/images/6/62/RefinedMaterialsIcon.png"},
+    {"name_en": "Explosive Powder", "name_fr": "Poudre Explosive", "category": "Refined", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/8/86/ExplosiveMaterialIcon.png"},
+    {"name_en": "Heavy Explosive Powder", "name_fr": "Poudre Explosive Lourde", "category": "Refined", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/5/5e/HeavyExplosiveMaterialIcon.png"},
+    {"name_en": "Petrol", "name_fr": "Essence", "category": "Refined", "stack": 0, "icon_url": "https://foxhole.wiki.gg/images/b/bd/PetrolIcon.png"},
+    {"name_en": "Diesel", "name_fr": "Diesel", "category": "Refined", "stack": 0, "icon_url": "https://foxhole.wiki.gg/images/b/b3/DieselIcon.png"},
+    
+    {"name_en": "Construction Materials", "name_fr": "Mat. de Construction (C-Mats)", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/2/25/ConstructionMaterialsIcon.png"},
+    {"name_en": "Processed Const. Mats", "name_fr": "Mat. de Const. Processés (P-Mats)", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/2/22/ProcessedConstructionMaterialsIcon.png"},
+    {"name_en": "Steel Construction Materials", "name_fr": "Mat. de Const. Acier", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/b/ba/SteelConstructionMaterialsIcon.png"},
+    {"name_en": "Concrete Materials", "name_fr": "Matériaux en Béton", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/1/16/ConcreteMaterialsIcon.png"},
+    {"name_en": "Assembly Materials I", "name_fr": "Mat. d'Assemblage I", "category": "Facility", "stack": 1, "icon_url": "https://foxhole.wiki.gg/images/f/f6/AssemblyMaterials1Icon.png"},
+    {"name_en": "Assembly Materials II", "name_fr": "Mat. d'Assemblage II", "category": "Facility", "stack": 1, "icon_url": "https://foxhole.wiki.gg/images/f/f4/AssemblyMaterials2Icon.png"},
+    {"name_en": "Assembly Materials III", "name_fr": "Mat. d'Assemblage III", "category": "Facility", "stack": 1, "icon_url": "https://foxhole.wiki.gg/images/7/77/AssemblyMaterials3Icon.png"},
+    {"name_en": "Assembly Materials IV", "name_fr": "Mat. d'Assemblage IV", "category": "Facility", "stack": 1, "icon_url": "https://foxhole.wiki.gg/images/9/9f/AssemblyMaterials4Icon.png"},
+    {"name_en": "Assembly Materials V", "name_fr": "Mat. d'Assemblage V", "category": "Facility", "stack": 1, "icon_url": "https://foxhole.wiki.gg/images/1/10/AssemblyMaterials5Icon.png"},
+    {"name_en": "Coke", "name_fr": "Coke", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/1/15/CokeIcon.png"},
+    {"name_en": "Heavy Oil", "name_fr": "Huile Lourde", "category": "Facility", "stack": 0, "icon_url": "https://foxhole.wiki.gg/images/2/20/HeavyOilIcon.png"},
+    {"name_en": "Enriched Oil", "name_fr": "Huile Enrichie", "category": "Facility", "stack": 0, "icon_url": "https://foxhole.wiki.gg/images/5/52/EnrichedOilIcon.png"},
+    {"name_en": "Sandbag", "name_fr": "Sac de Sable", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/3/3d/SandbagIcon.png"},
+    {"name_en": "Metal Beam", "name_fr": "Poutrelle Métallique", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/5/5a/MetalBeamIcon.png"},
+    {"name_en": "Barbed Wire", "name_fr": "Fil Barbelé", "category": "Facility", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/9/9a/BarbedWireIcon.png"},
+    
+    {"name_en": "30mm", "name_fr": "Obus de 30mm", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/7/7a/30mmIcon.png"},
+    {"name_en": "40mm", "name_fr": "Obus de 40mm", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/1/18/40mmIcon.png"},
+    {"name_en": "68mm", "name_fr": "Obus Anti-Char 68mm", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/c/ca/68mmIcon.png"},
+    {"name_en": "120mm", "name_fr": "Obus d'Artillerie 120mm", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/8/87/120mmIcon.png"},
+    {"name_en": "150mm", "name_fr": "Obus d'Artillerie 150mm", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/1/1d/150mmIcon.png"},
+    {"name_en": "250mm", "name_fr": "Obus de Mortier Lourd 250mm", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/f/f6/250mmIcon.png"},
+    {"name_en": "300mm", "name_fr": "Obus d'Artillerie 300mm", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/1/1e/300mmIcon.png"},
+    {"name_en": "Flame Ammo", "name_fr": "Munition Incendiaire", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/a/ab/FlameAmmoIcon.png"},
+    {"name_en": "RPG", "name_fr": "Roquette RPG", "category": "Ammo", "stack": 100, "icon_url": "https://foxhole.wiki.gg/images/1/19/RPGIcon.png"},
+    
+    {"name_en": "Specialist's Overcoat", "name_fr": "Manteau de Spécialiste", "category": "Uniform", "stack": 15, "icon_url": "https://foxhole.wiki.gg/images/8/87/CrateIcon.png"},
+    {"name_en": "Booker Storm Rifle Model 838", "name_fr": "Fusil d'Assaut Booker 838", "category": "Weapon", "stack": 20, "icon_url": "https://foxhole.wiki.gg/images/8/87/CrateIcon.png"},
+    {"name_en": "Anti-Tank Sticky Bomb", "name_fr": "Bombe Collante Anti-Char", "category": "Weapon", "stack": 10, "icon_url": "https://foxhole.wiki.gg/images/5/52/StickyBombIcon.png"}
+  ],
+  "facilities": [
+    {
+      "name": "Coal Refinery",
+      "modules": [
+        {
+          "name": "Coke Furnace",
+          "power_mw": 3,
+          "recipes": [
+            {"inputs": {"Coal": 200}, "outputs": {"Coke": 180}, "duration_sec": 270}
+          ]
+        },
+        {
+          "name": "Coal Liquefier",
+          "power_mw": 6,
+          "recipes": [
+            {"inputs": {"Coal": 300, "Water": 50}, "outputs": {"Concrete Materials": 1, "Sulfur": 10, "Oil": 50}, "duration_sec": 270}
+          ]
+        },
+        {
+          "name": "Advanced Coal Liquefier",
+          "power_mw": 6,
+          "recipes": [
+            {"inputs": {"Coal": 300, "Water": 100}, "outputs": {"Coke": 260, "Heavy Oil": 60}, "duration_sec": 405}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Materials Factory",
+      "modules": [
+        {
+          "name": "Metal Press",
+          "power_mw": 4,
+          "recipes": [
+            {"inputs": {"Salvage": 15, "Petrol": 25}, "outputs": {"Construction Materials": 3}, "duration_sec": 25}
+          ]
+        },
+        {
+          "name": "Forge",
+          "power_mw": 2,
+          "recipes": [
+            {"inputs": {"Salvage": 15, "Coke": 75}, "outputs": {"Assembly Materials I": 1}, "duration_sec": 60},
+            {"inputs": {"Salvage": 15, "Petrol": 50}, "outputs": {"Assembly Materials II": 1}, "duration_sec": 60}
+          ]
+        },
+        {
+          "name": "Assembly Bay",
+          "power_mw": 2,
+          "recipes": [
+            {"inputs": {"Salvage": 25}, "outputs": {"Sandbag": 5, "Construction Materials": 1}, "duration_sec": 25},
+            {"inputs": {"Salvage": 25}, "outputs": {"Metal Beam": 1, "Construction Materials": 1}, "duration_sec": 25},
+            {"inputs": {"Salvage": 25}, "outputs": {"Barbed Wire": 5, "Construction Materials": 1}, "duration_sec": 25}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Metalworks Factory",
+      "modules": [
+        {
+          "name": "Blast Furnace",
+          "power_mw": 8,
+          "recipes": [
+            {"inputs": {"Construction Materials": 3, "Components": 55, "Heavy Oil": 6}, "outputs": {"Processed Const. Mats": 3}, "duration_sec": 60},
+            {"inputs": {"Construction Materials": 3, "Sulfur": 20}, "outputs": {"Assembly Materials III": 1}, "duration_sec": 120},
+            {"inputs": {"Processed Const. Mats": 1, "Heavy Oil": 66}, "outputs": {"Assembly Materials IV": 1}, "duration_sec": 120}
+          ]
+        },
+        {
+          "name": "Engineering Station",
+          "power_mw": 12,
+          "recipes": [
+            {"inputs": {"Processed Const. Mats": 9, "Coke": 375, "Enriched Oil": 90, "Water": 100}, "outputs": {"Steel Construction Materials": 3}, "duration_sec": 90},
+            {"inputs": {"Steel Construction Materials": 3, "Coke": 245, "Assembly Materials I": 10, "Assembly Materials II": 10}, "outputs": {"Assembly Materials V": 1}, "duration_sec": 120}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oil Refinery",
+      "modules": [
+        {
+          "name": "Reformer",
+          "power_mw": 1,
+          "recipes": [
+            {"inputs": {"Oil": 50}, "outputs": {"Petrol": 50}, "duration_sec": 50}
+          ]
+        },
+        {
+          "name": "Cracking Unit",
+          "power_mw": 1,
+          "recipes": [
+            {"inputs": {"Oil": 50}, "outputs": {"Heavy Oil": 30}, "duration_sec": 55}
+          ]
+        },
+        {
+          "name": "Petrochemical Plant",
+          "power_mw": 6,
+          "recipes": [
+            {"inputs": {"Sulfur": 60, "Heavy Oil": 30}, "outputs": {"Enriched Oil": 30}, "duration_sec": 200}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ammunition Factory",
+      "modules": [
+        {
+          "name": "Large Shell Factory",
+          "power_mw": 4,
+          "recipes": [
+            {"inputs": {"Construction Materials": 2, "Heavy Explosive Powder": 2}, "outputs": {"120mm": 1}, "duration_sec": 25},
+            {"inputs": {"Construction Materials": 3, "Heavy Explosive Powder": 12}, "outputs": {"150mm": 1}, "duration_sec": 40},
+            {"inputs": {"Construction Materials": 2, "Heavy Explosive Powder": 8}, "outputs": {"300mm": 1}, "duration_sec": 120}
+          ]
+        },
+        {
+          "name": "Rocket Battery Workshop",
+          "power_mw": 4,
+          "recipes": [
+            {"inputs": {"Construction Materials": 2, "Heavy Explosive Powder": 4}, "outputs": {"Flame Ammo": 1}, "duration_sec": 25}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Infantry Kit Factory",
+      "modules": [
+        {
+          "name": "Heavy Munitions Foundry",
+          "power_mw": 24,
+          "recipes": [
+            {"inputs": {"Construction Materials": 45, "Explosive Powder": 220}, "outputs": {"30mm": 200}, "duration_sec": 9000},
+            {"inputs": {"Construction Materials": 175, "Explosive Powder": 1320}, "outputs": {"40mm": 200}, "duration_sec": 18000},
+            {"inputs": {"Construction Materials": 130, "Explosive Powder": 1320}, "outputs": {"68mm": 200}, "duration_sec": 18000},
+            {"inputs": {"Construction Materials": 65, "Explosive Powder": 495}, "outputs": {"RPG": 150}, "duration_sec": 9000}
+          ]
+        },
+        {
+          "name": "Small Arms Workshop",
+          "power_mw": 12,
+          "recipes": [
+            {"inputs": {"Construction Materials": 55, "Explosive Powder": 550}, "outputs": {"Anti-Tank Sticky Bomb": 100}, "duration_sec": 6900}
+          ]
+        },
+        {
+          "name": "Special-Issue Firearms Assembly",
+          "power_mw": 4,
+          "recipes": [
+            {"inputs": {"Processed Const. Mats": 3, "Assembly Materials II": 5}, "outputs": {"Booker Storm Rifle Model 838": 60}, "duration_sec": 75}
+          ]
+        }
+      ]
+    }
+  ]
+}
