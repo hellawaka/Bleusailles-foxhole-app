@@ -1,10 +1,26 @@
 import json
 import os
+import shutil
+import tempfile
+from pathlib import Path
 from sqlalchemy import create_engine, Column, Integer, String, Boolean, ForeignKey, text
 from sqlalchemy.orm import declarative_base, sessionmaker, relationship
 
-DB_URL = "sqlite:///foxhole_erp.db"
-engine = create_engine(DB_URL, connect_args={"check_same_thread": False})
+APP_DIR = Path(__file__).resolve().parent
+
+def resolve_db_path():
+    local_db = APP_DIR / "foxhole_erp.db"
+    if os.access(APP_DIR, os.W_OK) and (not local_db.exists() or os.access(local_db, os.W_OK)):
+        return local_db
+
+    fallback_db = Path(tempfile.gettempdir()) / "bleusailles_foxhole_erp.db"
+    if not fallback_db.exists() and local_db.exists():
+        shutil.copy2(local_db, fallback_db)
+    return fallback_db
+
+DB_PATH = resolve_db_path()
+DB_URL = f"sqlite:///{DB_PATH}"
+engine = create_engine(DB_URL, connect_args={"check_same_thread": False, "timeout": 15})
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 Base = declarative_base()
 
